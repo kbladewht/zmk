@@ -26,6 +26,7 @@ echo "Building for: $SHIELD_TARGET "
   # -S zmk-usb-logging \
   #-DCONFIG_ZMK_BLE=n 进制蓝牙方便开发速度
 west build -b nice_nano_k \
+-S zmk-usb-logging \
    -- -DSHIELD=corne_left -DCONFIG_ZMK_BLE=y
   
 
